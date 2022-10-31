@@ -1,1 +1,1 @@
-Welcome to the yamazoe.github.io wiki!
+# Welcome to the yamazoe.github.io wiki!
